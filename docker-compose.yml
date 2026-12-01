@@ -1,0 +1,5 @@
+services:
+  api-sentinel:
+    build: .
+    ports:
+      - "8008:8008"
